@@ -51,4 +51,4 @@ src/
 
 ## Live Deployment
 
-Deployed on Vercel: `<your-vercel-url>`
+Deployed on Vercel: https://go-business-referral-dashboard-tan.vercel.app/
